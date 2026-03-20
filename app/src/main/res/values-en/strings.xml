@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">Sights of The World</string>
+
+    <string name="baikal_title">Baikal Lake, Siberia, Russia</string>
+    <string name="baikal_author">Photo by Philipp Trubchenko on Unsplash (2019)</string>
+    <string name="baikal_desc">Photo of Baikal Lake, Siberia, Russia, by Philipp Trubchenko on Unsplash</string>
+
+    <string name="big_ben_title">Big Ben, London, England</string>
+    <string name="big_ben_author">Photo by Diogo Nunes on Unsplash (2020)</string>
+    <string name="big_ben_desc">Photo of Big Ben, London, England, by Diogo Nunes on Unsplash</string>
+
+    <string name="taj_mahal_title">Taj Mahal, Uttar Pradesh, India</string>
+    <string name="taj_mahal_author">Photo by Adi Lica on Unsplash (2020)</string>
+    <string name="taj_mahal_desc">Photo of Taj Mahal, Uttar Pradesh, India, by Adi Lica on Unsplash</string>
+
+    <string name="colosseum_title">Colosseum, Rome, Italy</string>
+    <string name="colosseum_author">Photo by Spencer Davis on Unsplash (2019)</string>
+    <string name="colosseum_desc">Photo of Colosseum, Rome, Italy, by Spencer Davis on Unsplash</string>
+
+    <string name="louvre_title">Louvre Museum, Paris, France</string>
+    <string name="louvre_author">Photo by Guillaume Meurice on Unsplash (2020)</string>
+    <string name="louvre_desc">Photo of Louvre Museum, Paris, France, by Guillaume Meurice on Unsplash</string>
+
+    <string name="next">Next</string>
+    <string name="previous">Previous</string>
+</resources>

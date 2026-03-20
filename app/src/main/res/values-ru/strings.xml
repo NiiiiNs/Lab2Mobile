@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">Достопримечательности мира</string>
+
+    <string name="baikal_title">Озеро Байкал, Сибирь, Россия</string>
+    <string name="baikal_author">Автор Филлип Трубченко, источник Unsplash (2019)</string>
+    <string name="baikal_desc">Фото Озера Байкал, Сибирь, Россия, автор Филлип Трубченко, источник Unsplash</string>
+
+    <string name="big_ben_title">Биг-Бен, Лондон, Англия</string>
+    <string name="big_ben_author">Автор Диого Нуньес, источник Unsplash (2020)</string>
+    <string name="big_ben_desc">Фото Биг-Бена, Лондон, Англия, автор Диого Нуньес, источник Unsplash</string>
+
+    <string name="taj_mahal_title">Тадж-Махал, штат Уттар-Прадеш, Индия</string>
+    <string name="taj_mahal_author">Автор Ади Лика, источник Unsplash (2020)</string>
+    <string name="taj_mahal_desc">Фото Тадж-Махала, штат Уттар-Прадеш, Индия, автор Ади Лика, источник Unsplash</string>
+
+    <string name="colosseum_title">Колизей, Рим, Италия</string>
+    <string name="colosseum_author">Автор Спенсер Дэвис, источник Unsplash (2019)</string>
+    <string name="colosseum_desc">Фото Колизея, Рим, Италия, автор Спенсер Дэвис, источник Unsplash</string>
+
+    <string name="louvre_title">Лувр, Париж, Франция</string>
+    <string name="louvre_author">Автор Гийом Мерис, источник Unsplash (2020)</string>
+    <string name="louvre_desc">Фото Лувра, Париж, Франция, автор Гийом Мерис, источник Unsplash</string>
+
+    <string name="next">Вперед</string>
+    <string name="previous">Назад</string>
+</resources>
